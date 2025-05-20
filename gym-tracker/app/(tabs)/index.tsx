@@ -1,19 +1,20 @@
-import { StyleSheet } from "react-native";
-
-import EditScreenInfo from "@/components/EditScreenInfo";
+import { StyleSheet, ScrollView } from "react-native";
 import { Text, View } from "@/components/Themed";
+import TodayPlanCard from "@/components/home/TodayPlanCard";
+import WeeklyProgressCard from "@/components/home/WeeklyProgressCard";
+import FriendActivityCard from "@/components/home/FriendActivityCard";
 
 export default function HomeScreen() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Tab One</Text>
-      <View
-        style={styles.separator}
-        lightColor="#eee"
-        darkColor="rgba(255,255,255,0.1)"
-      />
-      <EditScreenInfo path="app/(tabs)/home.tsx" />
-    </View>
+    <ScrollView style={{ padding: 16 }}>
+      <Text style={styles.title}>Today's Plan</Text>
+      <TodayPlanCard />
+      <Text style={styles.title}>Weekly Progress</Text>
+      <WeeklyProgressCard />
+      <Text style={styles.title}>Friend Activity</Text>
+      <FriendActivityCard />
+      {/* Other content below */}
+    </ScrollView>
   );
 }
 

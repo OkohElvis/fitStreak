@@ -1,5 +1,5 @@
-const tintColorLight = '#2f95dc';
-const tintColorDark = '#fff';
+const tintColorLight = '#a4133c';
+const tintColorDark = '#a4133c';
 
 export default {
   light: {
@@ -8,6 +8,13 @@ export default {
     tint: tintColorLight,
     tabIconDefault: '#ccc',
     tabIconSelected: tintColorLight,
+    card: '#fff',
+    subtitle: '#555',
+    buttonText: '#fff',
+    progressBarBackground: '#ddd',
+    noteBackground: '#fef9c3',
+    actionText: '#555',
+    flame:'orange'
   },
   dark: {
     text: '#fff',
@@ -15,5 +22,12 @@ export default {
     tint: tintColorDark,
     tabIconDefault: '#ccc',
     tabIconSelected: tintColorDark,
+    card: "#1A1A1A",
+    subtitle: '#888',
+    buttonText: '#fff',
+    progressBarBackground: '#333',
+    noteBackground: '#2d2d00',
+    actionText: '#888',
+    flame:'orange'
   },
 };
