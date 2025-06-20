@@ -4,7 +4,7 @@ import { Text, View } from "@/components/Themed";
 export default function WorkoutScreen() {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Tab Two</Text>
+      <Text style={styles.title}>Workout</Text>
       <View
         style={styles.separator}
         lightColor="#eee"

@@ -7,7 +7,7 @@ import FriendActivityCard from "@/components/home/FriendActivityCard";
 export default function HomeScreen() {
   return (
     <ScrollView style={{ padding: 16 }}>
-      <Text style={styles.title}>Today's Plan</Text>
+      <Text style={styles.title}>Dashboard</Text>
       <TodayPlanCard />
       <Text style={styles.title}>Weekly Progress</Text>
       <WeeklyProgressCard />
