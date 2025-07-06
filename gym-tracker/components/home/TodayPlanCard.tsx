@@ -11,7 +11,7 @@ export default function TodayPlanCard() {
   return (
     <View style={[styles.card, { backgroundColor: cardColor }]}>
       <View style={styles.row}>
-        <Text style={{ color: textColor }}>Upper Body Strength</Text>
+        <Text style={{ color: textColor }}>Special Endurance</Text>
         <Pressable style={[styles.button, { backgroundColor: buttonColor }]}>
           <Text style={[styles.buttonText, { color: buttonTextColor }]}>
             Start

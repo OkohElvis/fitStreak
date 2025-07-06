@@ -2,7 +2,6 @@ import { StyleSheet, ScrollView } from "react-native";
 import { Text, View } from "@/components/Themed";
 import TodayPlanCard from "@/components/home/TodayPlanCard";
 import WeeklyProgressCard from "@/components/home/WeeklyProgressCard";
-import FriendActivityCard from "@/components/home/FriendActivityCard";
 
 export default function HomeScreen() {
   return (
@@ -11,8 +10,6 @@ export default function HomeScreen() {
       <TodayPlanCard />
       <Text style={styles.title}>Weekly Progress</Text>
       <WeeklyProgressCard />
-      <Text style={styles.title}>Friend Activity</Text>
-      <FriendActivityCard />
       {/* Other content below */}
     </ScrollView>
   );
@@ -27,10 +24,5 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 20,
     fontWeight: "bold",
-  },
-  separator: {
-    marginVertical: 30,
-    height: 1,
-    width: "80%",
   },
 });
