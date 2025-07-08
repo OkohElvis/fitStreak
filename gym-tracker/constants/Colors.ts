@@ -1,5 +1,5 @@
 const tintColorLight = '#a4133c';
-const tintColorDark = '#00FF66';
+const tintColorDark = '#28A745';
 
 export default {
   light: {
@@ -18,13 +18,14 @@ export default {
   },
   dark: {
     text: '#fff',
-    background: '#000',
+    background: '#1C1C1E',
     tint: tintColorDark,
     tabIconDefault: '#ccc',
     tabIconSelected: tintColorDark,
-    card: "#1A1A1A",
+    card: "#2C2C2E",
     subtitle: '#888',
     buttonText: '#fff',
+    fontWeight: '600',
     progressBarBackground: '#333',
     noteBackground: '#2d2d00',
     actionText: '#888',

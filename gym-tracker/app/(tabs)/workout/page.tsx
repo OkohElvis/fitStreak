@@ -2,11 +2,17 @@
 
 import { Text, View } from "@/components/Themed";
 import { ScrollView, TouchableOpacity } from "react-native";
-import { workoutStyles } from "@/styles/WorkoutScreen.styles";
+import { createWorkoutStyles } from "@/styles/WorkoutScreen.styles";
 import { BottomSheetModal, BottomSheetView } from "@gorhom/bottom-sheet";
 import { useMemo, useRef, useCallback } from "react";
+import { useColorScheme } from "@/components/useColorScheme";
+import Colors from "@/constants/Colors";
+import SessionModal from "@/components/SessionModal";
 
 export default function WorkoutScreen() {
+  const colorScheme = useColorScheme();
+  const currentColorScheme = colorScheme || "light";
+  const workoutStyles = createWorkoutStyles(currentColorScheme);
   const bottomSheetRef = useRef<BottomSheetModal>(null);
 
   const snapPoints = useMemo(() => ["90%"], []);
@@ -45,12 +51,12 @@ export default function WorkoutScreen() {
         ref={bottomSheetRef}
         index={0}
         snapPoints={["90%"]}
-        backgroundStyle={{ backgroundColor: "#1c1c1e" }}
+        backgroundStyle={{
+          backgroundColor: Colors[currentColorScheme].background,
+        }}
         enablePanDownToClose={true}
       >
-        <BottomSheetView style={workoutStyles.sheetContent}>
-          <Text style={workoutStyles.sheetTitle}>Create a New Session</Text>
-        </BottomSheetView>
+        <SessionModal />
       </BottomSheetModal>
     </View>
   );
