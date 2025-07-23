@@ -1,5 +1,6 @@
 import { View, Text, TouchableOpacity } from "react-native";
 import { useState } from "react";
+import Colors from "@/constants/Colors";
 
 export default function EventSelector({
   value,
@@ -20,7 +21,7 @@ export default function EventSelector({
             onPress={() => onChange(option)}
             style={{
               flex: 1,
-              backgroundColor: isActive ? "#32CD32" : "#2c2c2e",
+              backgroundColor: isActive ? Colors.dark.tint : "#ccc",
               paddingVertical: 10,
               alignItems: "center",
               borderRadius: 8,

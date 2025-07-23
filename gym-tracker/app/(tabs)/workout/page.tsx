@@ -36,7 +36,7 @@ export default function WorkoutScreen() {
           <Text style={workoutStyles.buttonText}>Start New Session</Text>
         </TouchableOpacity>
 
-        <Text style={workoutStyles.sectionTitle}>Sessions</Text>
+        <Text style={workoutStyles.sectionTitle}>Session HIstory</Text>
         <View style={workoutStyles.row}>
           <TouchableOpacity style={workoutStyles.card}>
             <Text style={workoutStyles.cardText}>New Session</Text>
@@ -50,7 +50,7 @@ export default function WorkoutScreen() {
       <BottomSheetModal
         ref={bottomSheetRef}
         index={0}
-        snapPoints={["90%"]}
+        snapPoints={["100%"]}
         backgroundStyle={{
           backgroundColor: Colors[currentColorScheme].background,
         }}
